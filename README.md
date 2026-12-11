@@ -1,9 +1,58 @@
-# Screw Word Quest
+<p align="center">
+  <img src="AppStore/AppIcon-1024.png" width="160" alt="Screw Word Quest app icon">
+</p>
 
-An original, free, offline word puzzle game for iPhone and iPad, built with Swift 6 and SwiftUI.
-No ads, no analytics, no tracking, no accounts, and no network access.
+<h1 align="center">Screw Word Quest</h1>
 
-<p align="center"><img src="AppStore/Screenshots/iPhone-6.9/02_gameplay.png" width="220"> <img src="AppStore/Screenshots/iPhone-6.9/04_hard_level.png" width="220"> <img src="AppStore/Screenshots/iPhone-6.9/03_levels.png" width="220"></p>
+<p align="center"><b>Unscrew letters. Spell words. Clear the board.</b><br>
+A free, offline word puzzle for iPhone and iPad. No ads, no tracking, no in-app purchases.</p>
+
+<p align="center">
+  <a href="https://sameer348.github.io/SCREW-WORDS-PUZZLE/privacy.html">Privacy Policy</a> ·
+  <a href="https://sameer348.github.io/SCREW-WORDS-PUZZLE/">Support</a>
+</p>
+
+## Screenshots
+
+### iPhone
+<p align="center">
+  <img src="AppStore/Screenshots/iPhone-6.9/02_gameplay.png" width="200">
+  <img src="AppStore/Screenshots/iPhone-6.9/04_hard_level.png" width="200">
+  <img src="AppStore/Screenshots/iPhone-6.9/03_levels.png" width="200">
+  <img src="AppStore/Screenshots/iPhone-6.9/01_home.png" width="200">
+</p>
+
+### iPad
+<p align="center">
+  <img src="AppStore/Screenshots/iPad-13/02_gameplay.png" width="300">
+  <img src="AppStore/Screenshots/iPad-13/04_hard_level.png" width="300">
+</p>
+
+## Description
+
+Grab your screwdriver and get ready to twist!
+
+Screw Word Quest is a cozy word puzzle where every screw on the board holds a letter. Unscrew the right letters in the right order to spell the hidden words. Each word you find pulls its screws out, and empty planks crash off the board.
+
+### Features
+- 100 handcrafted levels, from Beginner to Expert
+- Satisfying 3D-style screws, wooden planks and metal plates
+- Locks, tight screws and move-limited challenge levels
+- Hints, undo and shuffle when you get stuck
+- Stars, coins, statistics and 11 achievements to unlock
+- Relaxing original music and crunchy sound effects
+- Works fully offline, so you can play anywhere
+- Designed for iPhone and iPad
+
+### Completely free
+There are no ads, no in-app purchases, no subscriptions and no account. Every level and feature is free, and coins are earned only by playing.
+
+### Your privacy
+Screw Word Quest collects no data at all. There is no tracking, no analytics and no internet connection. Your progress stays on your device.
+
+## Tech
+
+Built with Swift 6 and SwiftUI and targets iOS 17+. No third-party dependencies, no network access.
 
 ## How the game works
 
